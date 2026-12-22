@@ -8,7 +8,7 @@ It only **reads** from GitHub. It never comments on, labels, closes or edits an 
 
 ## How it works
 
-The workspace follows Interpretable Context Methodology (ICM): numbered stage folders, a `CONTEXT.md` contract per stage, and plain Markdown handoffs that you can review and edit between stages.
+The workspace follows [Interpretable Context Methodology (ICM)](https://github.com/RinDig/Interpretable-Context-Methodology): numbered stage folders, a `CONTEXT.md` contract per stage, and plain Markdown handoffs that you can review and edit between stages.
 
 | Stage | What it does | Writes |
 |---|---|---|
