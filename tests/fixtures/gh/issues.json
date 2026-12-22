@@ -1,0 +1,8 @@
+[
+ {"number": 88, "title": "Fix: label prices", "state": "open", "html_url": "https://github.com/acme/widgets/issues/88",
+  "body": "Label prices look wrong.", "labels": [{"name": "shipping"}], "milestone": {"title": "v0.9-alpha"}},
+ {"number": 89, "title": "Get a live API key", "state": "open", "html_url": "https://github.com/acme/widgets/issues/89",
+  "body": null, "labels": [], "milestone": {"title": "v0.9-alpha"}},
+ {"number": 95, "title": "A pull request", "state": "open", "html_url": "https://github.com/acme/widgets/pull/95",
+  "body": "pr", "labels": [], "milestone": null, "pull_request": {"url": "x"}}
+]

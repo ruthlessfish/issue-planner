@@ -1,0 +1,7 @@
+{
+  "repos/acme/widgets/milestones\\?state=all&per_page=100": ["milestones.json"],
+  "repos/acme/widgets/issues\\?state=open&per_page=100&milestone=2": ["issues.json"],
+  "repos/acme/widgets/issues\\?state=open&per_page=100&labels=good%20first%20issue,shipping": ["issues.json"],
+  "repos/acme/widgets/issues/88/comments\\?per_page=100": ["comments-88-p1.json", "comments-88-p2.json"],
+  "repos/acme/widgets/issues/89/comments\\?per_page=100": ["empty.json"]
+}
